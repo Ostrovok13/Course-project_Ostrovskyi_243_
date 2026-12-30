@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['head', 'helmet', 'person']
+
+roboflow:
+  workspace: -99vcf
+  project: hard-hat-workers-dp7ei-vwk5a
+  version: 1
+  license: Public Domain
+  url: https://app.roboflow.com/-99vcf/hard-hat-workers-dp7ei-vwk5a/1

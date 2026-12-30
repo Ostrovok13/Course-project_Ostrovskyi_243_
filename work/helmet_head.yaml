@@ -1,0 +1,6 @@
+names:
+  0: helmet
+  1: head
+path: C:\Users\vitic\MSSHI\artificial-systems-course\course-project\work\dataset2
+train: train/images
+val: val/images

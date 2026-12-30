@@ -1,0 +1,9 @@
+ultralytics==8.4.253
+torch==2.14.0
+torchvision==0.29.0
+opencv-python==5.1.0.95
+numpy==2.5.3
+pandas==3.0.6
+matplotlib==3.11.2
+PyYAML==6.0.3
+clip @ https://github.com/ultralytics/CLIP/archive/refs/heads/main.zip
